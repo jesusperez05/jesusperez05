@@ -3,7 +3,6 @@
 </p>
 
 Estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma, con formación previa en Sistemas Microinformáticos y Redes.
-
 ## Stack
 
 **Lenguajes y datos**
@@ -37,9 +36,9 @@ Estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma, con formación
 
 ## Proyecto destacado
 
-### [Gestor de Candidaturas v2.0](https://github.com/jesusperez05/Ejercicio_Integrador_T1_HJ)
+### [Gestor de Candidaturas v2.0](https://github.com/Huromon/Ejercicio_Integrador_T1_HJ)
 
-Aplicación de escritorio JavaFX para gestionar candidaturas laborales, desarrollada en equipo de 2.
+Aplicación de escritorio JavaFX para gestionar candidaturas laborales, desarrollada en equipo de 2 con [Hugo](https://github.com/Huromon), responsable de la interfaz.
 **Mi parte: la capa de acceso a datos.**
 
 - JDBC puro sobre MySQL con patrón Repository.
@@ -47,7 +46,7 @@ Aplicación de escritorio JavaFX para gestionar candidaturas laborales, desarrol
 - Transacciones con commit y rollback, y credenciales en variables de entorno.
 - Filtros combinables con PreparedStatement.
 
-[Ver repositorio](https://github.com/jesusperez05/Ejercicio_Integrador_T1_HJ) | [Repositorio original del equipo](https://github.com/Huromon/Ejercicio_Integrador_T1_HJ)
+[Ver repositorio del proyecto](https://github.com/Huromon/Ejercicio_Integrador_T1_HJ)
 
 ## Experiencia práctica
 
